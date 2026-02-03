@@ -1,0 +1,11 @@
+{
+  "name": "support-assistant",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "weweb build -- name=support-assistant type=wwobject",
+    "serve": "weweb serve"
+  },
+  "devDependencies": {
+    "@weweb/cli": "latest"
+  }
+}
